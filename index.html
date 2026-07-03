@@ -130,7 +130,7 @@ body{
   box-shadow:0 20px 50px rgba(0,0,0,.6);
   background:rgba(255,255,255,.08);
   backdrop-filter:blur(14px);
-  max-width:420px;           /* чуть компактнее под квадратное видео */
+  max-width:360px;
   margin:0 auto;
 }
 
@@ -138,10 +138,11 @@ video{
   width:100%;
   display:block;
   /* делаем обложку без уродливых полос – всегда заполняет карточку */
-  aspect-ratio:4/5;
+  aspect-ratio:9/16;
   background:#020814;
   object-fit:cover;
-  max-height:60vh;
+  object-position:center top;
+  max-height:min(72vh, 720px);
 }
 
 .play-btn{
@@ -212,7 +213,7 @@ h2{
   }
   
   video {
-    max-height:50vh;
+    max-height:62vh;
   }
   
   .play-btn {
@@ -302,7 +303,7 @@ h2{
 <!-- MAIN -->
 <div class="container">
   <div class="video-box">
-    <video id="video" poster="images/photo_2025-12-05_18-15-40.png" preload="metadata" playsinline muted>
+    <video id="video" poster="images/falling-pickaxe-landing.jpg" preload="metadata" playsinline muted>
       <source src="video/promo2.mp4" type="video/mp4">
     </video>
   </div>
